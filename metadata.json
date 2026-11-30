@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Wedding — Raka & Nabila",
+  "description": "Portal galeri pernikahan Hadiyan & Han Refita (5 Desember 2026) dengan unggah foto kamera langsung tanpa daftar, QR code tamu, watermark otomatis, sinkronisasi Google Drive, kalender acara, dan dasbor pengelola real-time.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
